@@ -11,7 +11,7 @@ import subprocess
 
 APP_NAME = "KORVEX Disk Manager"
 APP_ID = "korvex-disk-manager"
-APP_VERSION = "1.0.0"
+APP_VERSION = "1.1.0"
 
 IS_WINDOWS = sys.platform.startswith("win")
 IS_LINUX = sys.platform.startswith("linux")
